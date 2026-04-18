@@ -1,0 +1,24 @@
+{
+  "supplier": {
+    "name": "MassivWood Ltd."
+  },
+  "layups": [
+    {
+      "name": "Custom Span Beam",
+      "layers": [
+        {
+          "layer_order": 1,
+          "thickness": 55,
+          "width": 1500,
+          "angle": 90
+        },
+        {
+          "layer_order": 2,
+          "thickness": 35,
+          "width": 1550,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "supplier": {
+    "name": "MassivWood Ltd."
+  },
+  "layups": [
+    {
+      "name": "Custom Span Beam",
+      "layers": [
+        {
+          "layer_order": 1,
+          "thickness": 50,
+          "width": 1700,
+          "angle": 90
+        },
+        {
+          "layer_order": 5,
+          "thickness": 48,
+          "width": 1700,
+          "angle": 0
+        }
+      ]
+    },
+    {
+      "name": "Overwrite Demo Panel",
+      "layers": [
+        {
+          "layer_order": 1,
+          "thickness": 35,
+          "width": 1400,
+          "angle": 0
+        },
+        {
+          "layer_order": 2,
+          "thickness": 25,
+          "width": 1400,
+          "angle": 90
+        },
+        {
+          "layer_order": 3,
+          "thickness": 35,
+          "width": 1400,
+          "angle": 0
+        }
+      ]
+    }
+  ]
+}
