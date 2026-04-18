@@ -41,6 +41,10 @@ Tambahan improvement yang saya sertakan:
 
 ## Preview Aplikasi
 
+Demo video:
+
+[Tonton Demo Aplikasi di YouTube](https://youtu.be/l9BT5_Qa7Qs?feature=shared)
+
 ### Dashboard / Supplier Workspace
 
 ![Dashboard Preview](./Dashboard.png)
@@ -151,7 +155,7 @@ Import dilakukan dari halaman detail supplier melalui modal. Flow-nya sebagai be
 5. user memilih strategi penyelesaian conflict
 6. sistem menjalankan import sesuai keputusan tersebut
 
-## Aturan Conflict Detection
+## Rules Conflict Detection
 
 Aturan conflict yang saya terapkan mengikuti brief assignment.
 
